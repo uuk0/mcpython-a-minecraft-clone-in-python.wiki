@@ -15,7 +15,6 @@ it has a command line with the following commands:
      -0: player can die. can only brake brakeable blocks, this not instant
      -1: player can't die. infinity blocks, can break all blocks instant
 
-wood_log: change directon with nbt: side: U, D, N, O, S, W, A: A is all sides the side textur
      -2: player can die. can't brake any block
      -3: player can't die. player has no physikal system (taht mens he don't fell and can go throw all blocks)
  -/tp x y z: telepotz the player to the given position
@@ -33,3 +32,5 @@ wood_log: change directon with nbt: side: U, D, N, O, S, W, A: A is all sides th
  -/changeinventory id x y: move an inventory-slot to the given position
  -/itemnbtread: get block-nbtdatasave of selected item
  -/updatecrafting: update the crafting-slot-input and output
+
+wood_log: change directon with nbt: side: U, D, N, O, S, W, A: A is all sides the side textur
