@@ -14,6 +14,8 @@ it has a command line with the following commands:
  -/gamemode: set the gamemode of the player. 0, 1, 2, 3
      -0: player can die. can only brake brakeable blocks, this not instant
      -1: player can't die. infinity blocks, can break all blocks instant
+
+wood_log: change directon with nbt: side: U, D, N, O, S, W, A: A is all sides the side textur
      -2: player can die. can't brake any block
      -3: player can't die. player has no physikal system (taht mens he don't fell and can go throw all blocks)
  -/tp x y z: telepotz the player to the given position
