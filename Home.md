@@ -1,7 +1,5 @@
 Wiki for the game
 
-it contains a not efficend load and save system. loading took too long
-
 it has a crafting system (only 2x2) in inventory. crafting-recipis are definited in crafting.py
 
 it has a command line with the following commands:
