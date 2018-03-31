@@ -1,0 +1,1 @@
+The game has his own saving / loading system with autosave (at the moment only Blocks) wich is saving chunk by chunk
