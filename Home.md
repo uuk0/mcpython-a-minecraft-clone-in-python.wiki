@@ -1,7 +1,5 @@
 Wiki for the game
 
-the game has a litle world-generator wich is using some of the blocks in the game. It came from the orginal-code. located in worldhandler.py
-
 it contains a not efficend load and save system. loading took too long
 
 it has a crafting system (only 2x2) in inventory. crafting-recipis are definited in crafting.py
