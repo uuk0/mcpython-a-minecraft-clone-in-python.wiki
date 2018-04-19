@@ -32,3 +32,8 @@ the following commands are definited:
 -/gamerule [name] [value]: change the gamerule (in config.txt) for the local game
 -/resetslots: reset the positions of ALL slots
 -/list [group]: list all items of the group. arival groups: items, blocks
+-/reload: reload all chunks
+-/savestructur [name] [sx] [sy] [sz] [ex] [ey] [ez] {bool copyair}: save the given area to file
+-/gamestatechange [name]: change the game state (list in initscript.txt)
+-/backup {name}: make a backup
+-/summon [name] [x] [y] [z]: summon the given entity at the gievn position
